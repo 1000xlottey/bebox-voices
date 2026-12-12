@@ -848,6 +848,336 @@
      "pitch": 2
     }
    }
+  },
+  {
+   "id": "us-male-1",
+   "name": "美式男声",
+   "author": "Wismut（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/Wismut/RVC_US_Male_1",
+   "license": "Apache-2.0",
+   "gender": "male",
+   "source": "https://huggingface.co/Wismut/RVC_US_Male_1",
+   "files": [
+    {
+     "name": "us-male-1_stream_qdq.onnx",
+     "url": "models/us-male-1/us-male-1_stream_qdq.onnx",
+     "sha256": "74a8f68291b520a928b3829ea9006c75c819cd078923a21e123319d77d66a923",
+     "size": 42799746
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/us-male-1/male.m4a",
+     "sha256": "26b2ccc480c5dfc268bc249598b2ecd927654deaaa23e83182f8155350b665b9",
+     "size": 86202,
+     "duration": 10.181,
+     "pitch": 1
+    },
+    "female": {
+     "url": "previews/us-male-1/female.m4a",
+     "sha256": "475565d02f282b59b3e22b70e62e3f6019b3d70b92717fb4a1b3f9168c3816f0",
+     "size": 93549,
+     "duration": 10.866,
+     "pitch": -10
+    }
+   }
+  },
+  {
+   "id": "zundamon",
+   "name": "俊达萌（ずんだもん）",
+   "author": "ずんずんプロジェクト（zunzunpj，官方发布）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/zunzunpj/zundamon_RVC",
+   "license": "按官方音源利用规约 zunko.jp/con_ongen_kiyaku.html：商用、非商用都可以用，使用时要注明出处（例：ずんだもん / Zundamon），并遵守音源共通规约",
+   "gender": "anime",
+   "source": "https://huggingface.co/zunzunpj/zundamon_RVC",
+   "files": [
+    {
+     "name": "zundamon_stream_qdq.onnx",
+     "url": "models/zundamon/zundamon_stream_qdq.onnx",
+     "sha256": "1565257b28326a9ebf446b6bb9adbaae5433befcde38f0016f9488363bc98260",
+     "size": 42799748
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/zundamon/male.m4a",
+     "sha256": "d1cadc9af0e57b733b00e56f219bec8c3cb8e0fd8a55750cf34600d903f0a736",
+     "size": 89081,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/zundamon/female.m4a",
+     "sha256": "1f1605b2cb2d9647b923acde0044978745b61e1b55019b53c676056f01411036",
+     "size": 92963,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "yukkuri",
+   "name": "油库里（ゆっくり）",
+   "author": "kuwacom（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/kuwacom/RVC-Models",
+   "license": "MIT（作者注明：请只作私人使用，并注意著作权）",
+   "gender": "other",
+   "source": "https://huggingface.co/kuwacom/RVC-Models",
+   "files": [
+    {
+     "name": "yukkuri_stream_qdq.onnx",
+     "url": "models/yukkuri/yukkuri_stream_qdq.onnx",
+     "sha256": "a1b26a4fc53757b7240524a98c10f04c9bbdfc21c0997d207edaafd56ea60afa",
+     "size": 37991194
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/yukkuri/male.m4a",
+     "sha256": "e50a4c6f9b4a99c350efb213644a26dda61c27bcdcddb4df52919b0bd57364e6",
+     "size": 84401,
+     "duration": 10.181,
+     "pitch": 10
+    },
+    "female": {
+     "url": "previews/yukkuri/female.m4a",
+     "sha256": "3aaed7a2a5f3137f79a11d1d2616a6ad9d92c9048dd655c62fb5921d77dc7678",
+     "size": 89684,
+     "duration": 10.866,
+     "pitch": -2
+    }
+   }
+  },
+  {
+   "id": "soyo",
+   "name": "长崎素世",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TogetsuDo/soyo-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/soyo-rvc",
+   "files": [
+    {
+     "name": "soyo_stream_qdq.onnx",
+     "url": "models/soyo/soyo_stream_qdq.onnx",
+     "sha256": "15129dbdacb673fc577fd1368a3f4380ebe35620fef69d6d9d9f7b1dc1e7d980",
+     "size": 42799749
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/soyo/male.m4a",
+     "sha256": "2e026a9bb251bfa39b9c9dea3c426d2779e87b2a576389ae0949bcc8c9a1eeea",
+     "size": 86804,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/soyo/female.m4a",
+     "sha256": "071c95411cfa4ec0992785b928ced97d35b9cd3615a8fc17e1c43e6055438a79",
+     "size": 92438,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "eyjafjalla",
+   "name": "艾雅法拉",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TogetsuDo/eyjafjalla-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/eyjafjalla-rvc",
+   "files": [
+    {
+     "name": "eyjafjalla_stream_qdq.onnx",
+     "url": "models/eyjafjalla/eyjafjalla_stream_qdq.onnx",
+     "sha256": "5b000a46161bbcfbc1ec2f85d27f54beb6a30359591f909c57f87dd766372302",
+     "size": 42799752
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/eyjafjalla/male.m4a",
+     "sha256": "e8c38615156cca82e1210916f9c04064bb03785a6cd9e2fa8c71d07756ca48fa",
+     "size": 86842,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/eyjafjalla/female.m4a",
+     "sha256": "63fb99a46eae1fee37c957b5ad896894b5a1e31545661f0028877edc767caecc",
+     "size": 94194,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "umiri",
+   "name": "八幡海铃",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TogetsuDo/umiri-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/umiri-rvc",
+   "files": [
+    {
+     "name": "umiri_stream_qdq.onnx",
+     "url": "models/umiri/umiri_stream_qdq.onnx",
+     "sha256": "c197d90e716b1077f81d2081c180dd4333b806f5ecb02eeae233e00cfb140cea",
+     "size": 37991197
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/umiri/male.m4a",
+     "sha256": "0211b55b483cb199281efa673d864022f8970bdbde6ba97b14bbd9f76c0d13eb",
+     "size": 88558,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/umiri/female.m4a",
+     "sha256": "af08aa4951d3ba30e30788caf1b8aa6444b3bba2badba00496600c1c804ac1d6",
+     "size": 94377,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "sylphy",
+   "name": "希露菲",
+   "author": "ichayc（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/ichayc/RVC_Sylphy",
+   "license": "OpenRAIL（作者注明：仅供学习交流，严禁商业用途；声音版权归声优茅野爱衣和《无职转生》制作委员会）",
+   "gender": "anime",
+   "source": "https://huggingface.co/ichayc/RVC_Sylphy",
+   "files": [
+    {
+     "name": "sylphy_stream_qdq.onnx",
+     "url": "models/sylphy/sylphy_stream_qdq.onnx",
+     "sha256": "860900294ef97d1c094e7ded829de2c3fde4988689530ab97cac721fd9e1831f",
+     "size": 37991196
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/sylphy/male.m4a",
+     "sha256": "0f76871c8ed2afa8e18b0e496221a292e5e4293212344acc98e4a20a7ee2c92b",
+     "size": 83483,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/sylphy/female.m4a",
+     "sha256": "bbb33863456b88b1496a38d7567d5ae38fba61406f7f41d7cfa6d18b8e18181e",
+     "size": 89062,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "de-narrator",
+   "name": "极乐迪斯科旁白",
+   "author": "Its7up（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/Its7up/Disco-Elysium-Narrator-RVC-v2",
+   "license": "作者没有注明授权（游戏《极乐迪斯科》旁白的声音，非官方）",
+   "gender": "male",
+   "source": "https://huggingface.co/Its7up/Disco-Elysium-Narrator-RVC-v2",
+   "files": [
+    {
+     "name": "de-narrator_stream_qdq.onnx",
+     "url": "models/de-narrator/de-narrator_stream_qdq.onnx",
+     "sha256": "16873bc457fcb18d97b21c334816da83f4834bd0c3f2d278adbaa4615f24348d",
+     "size": 42799753
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/de-narrator/male.m4a",
+     "sha256": "613b2234291ddd56cc00fdd805a18b42ad8f0fee3fdaefacf7579c30e6f66384",
+     "size": 87418,
+     "duration": 10.181,
+     "pitch": 1
+    },
+    "female": {
+     "url": "previews/de-narrator/female.m4a",
+     "sha256": "ae75397b8130fa31c9e86cf3839c542196efa080243536054d7cff5f83f1768a",
+     "size": 91528,
+     "duration": 10.866,
+     "pitch": -10
+    }
+   }
+  },
+  {
+   "id": "stronghold-zh",
+   "name": "要塞中文旁白",
+   "author": "Metalhead33（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/Metalhead33/RVC_Stronghold_Chinese_Narrator",
+   "license": "作者没有注明授权（游戏《要塞》中文旁白的声音，非官方）",
+   "gender": "male",
+   "source": "https://huggingface.co/Metalhead33/RVC_Stronghold_Chinese_Narrator",
+   "files": [
+    {
+     "name": "stronghold-zh_stream_qdq.onnx",
+     "url": "models/stronghold-zh/stronghold-zh_stream_qdq.onnx",
+     "sha256": "dfaa7244c2ea97aaff7c93d0d0685403e9f764a1d94956d14e62f79b86c2d31f",
+     "size": 37991179
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/stronghold-zh/male.m4a",
+     "sha256": "1f8b3464cc28e44a2df3c787163bf2cefbc48cc25d3ca02a4153b86c74dd5d67",
+     "size": 85611,
+     "duration": 10.181,
+     "pitch": 1
+    },
+    "female": {
+     "url": "previews/stronghold-zh/female.m4a",
+     "sha256": "c85938c934e9f0ef194130b530b4c4ef00e63ebfd66370c67b5231f2a503dbac",
+     "size": 90334,
+     "duration": 10.866,
+     "pitch": -10
+    }
+   }
+  },
+  {
+   "id": "bang-ran",
+   "name": "美竹兰",
+   "author": "Wanlau（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/Wanlau/RVC_BanGDream",
+   "license": "作者没有注明授权（角色出自《BanG Dream!》，非官方的社区训练产物）",
+   "gender": "anime",
+   "source": "https://huggingface.co/Wanlau/RVC_BanGDream",
+   "files": [
+    {
+     "name": "bang-ran_stream_qdq.onnx",
+     "url": "models/bang-ran/bang-ran_stream_qdq.onnx",
+     "sha256": "bb9659b06637e450e07eebcfff81516c8f68a62f15b611cdd4ea727467c4b55a",
+     "size": 42799748
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/bang-ran/male.m4a",
+     "sha256": "2162363e524e77d42e18a47658dd2135a878c60df5b6a30ed7ec70c8735d9d35",
+     "size": 87258,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/bang-ran/female.m4a",
+     "sha256": "623723185cd3d785c71bb676d2d58fded601503afa9d41972608befc5fab92a5",
+     "size": 92378,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
   }
  ],
  "previewSource": {
