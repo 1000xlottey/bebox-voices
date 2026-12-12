@@ -353,6 +353,501 @@
      "pitch": 2
     }
    }
+  },
+  {
+   "id": "aiso-howatto",
+   "name": "千早 · 软绵",
+   "author": "千早神社（aa444rt 发布在 Hugging Face）",
+   "desc": "RVC v2，专为变声做的原创少女声线（不带音高的一类），BeBox 转成流式 · huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "license": "MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666）",
+   "gender": "female",
+   "source": "https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "files": [
+    {
+     "name": "aiso-howatto_stream_qdq.onnx",
+     "url": "models/aiso-howatto/aiso-howatto_stream_qdq.onnx",
+     "sha256": "e2a8f679df68b46fb50b169b674e3bc52f4bc7deeab08859a81a5bc9ec97f82a",
+     "size": 37222633
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/aiso-howatto/male.m4a",
+     "sha256": "35d7cb036051e1f2b1d29ceca77241da13428748fade1103111361d735a03445",
+     "size": 86070,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/aiso-howatto/female.m4a",
+     "sha256": "e9396258071366ee7b8ec2fa4057ff54cfa74bd27e053ef4fb88eb3d5992fc8b",
+     "size": 92797,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "aiso-kakkoii",
+   "name": "千早 · 帅气",
+   "author": "千早神社（aa444rt 发布在 Hugging Face）",
+   "desc": "RVC v2，专为变声做的原创少女声线（不带音高的一类），BeBox 转成流式 · huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "license": "MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666）",
+   "gender": "female",
+   "source": "https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "files": [
+    {
+     "name": "aiso-kakkoii_stream_qdq.onnx",
+     "url": "models/aiso-kakkoii/aiso-kakkoii_stream_qdq.onnx",
+     "sha256": "523dc1d67a77560fa25a1fc7fd2a4208c32348550f830af6317a1f49861d5cdf",
+     "size": 37222630
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/aiso-kakkoii/male.m4a",
+     "sha256": "3b04cf3412f17ff54b70ed729f49ae669c39ebc15c34a86d0e8ebafa3982630a",
+     "size": 87256,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/aiso-kakkoii/female.m4a",
+     "sha256": "5771101fef8492674efab91a720775dedb6f7b62ebd72314c4038a50e85d5e1f",
+     "size": 93302,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "aiso-sarasara",
+   "name": "千早 · 清爽",
+   "author": "千早神社（aa444rt 发布在 Hugging Face）",
+   "desc": "RVC v2，专为变声做的原创少女声线（不带音高的一类），BeBox 转成流式 · huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "license": "MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666）",
+   "gender": "female",
+   "source": "https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "files": [
+    {
+     "name": "aiso-sarasara_stream_qdq.onnx",
+     "url": "models/aiso-sarasara/aiso-sarasara_stream_qdq.onnx",
+     "sha256": "078dae7e1ba2e551dbc3862876c4fac56c4f3df8e94dd6306fb0a3e20d9b0044",
+     "size": 37222631
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/aiso-sarasara/male.m4a",
+     "sha256": "c93b2041b48ffa410b584cf98c441299580e85b46558ef2a856d593b38949168",
+     "size": 88316,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/aiso-sarasara/female.m4a",
+     "sha256": "a6cea7b578b7350f7e3b94dfe6af9a3973f5b693d2ddffb06675e4d7673297d0",
+     "size": 91835,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "aiso-sittori",
+   "name": "千早 · 温润",
+   "author": "千早神社（aa444rt 发布在 Hugging Face）",
+   "desc": "RVC v2，专为变声做的原创少女声线（不带音高的一类），BeBox 转成流式 · huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "license": "MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666）",
+   "gender": "female",
+   "source": "https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "files": [
+    {
+     "name": "aiso-sittori_stream_qdq.onnx",
+     "url": "models/aiso-sittori/aiso-sittori_stream_qdq.onnx",
+     "sha256": "49751a4c8f51294fa67e2f65a43fd0832fc4b2e54456c00cb137ba07f307af54",
+     "size": 37222627
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/aiso-sittori/male.m4a",
+     "sha256": "9d52fcd068d44f412c47420fcc1c276ac2298ec70200ec5d2986d2c15c0d9753",
+     "size": 87706,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/aiso-sittori/female.m4a",
+     "sha256": "5ccf60b533dcb5f72b62bac0de8e37380e82ea1fdd07784b78ff7a97a1dd9ca0",
+     "size": 92174,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "aiso-syakitto",
+   "name": "千早 · 利落",
+   "author": "千早神社（aa444rt 发布在 Hugging Face）",
+   "desc": "RVC v2，专为变声做的原创少女声线（不带音高的一类），BeBox 转成流式 · huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "license": "MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666）",
+   "gender": "female",
+   "source": "https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens",
+   "files": [
+    {
+     "name": "aiso-syakitto_stream_qdq.onnx",
+     "url": "models/aiso-syakitto/aiso-syakitto_stream_qdq.onnx",
+     "sha256": "1e0eab8d4b8a84a7740e5b31dfcfe957925c354d6d93bf6b295857ca9095a556",
+     "size": 37222629
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/aiso-syakitto/male.m4a",
+     "sha256": "2da7925811911339fbadee7771a437ea8c62053dce74cc799769507f78be0cf9",
+     "size": 88020,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/aiso-syakitto/female.m4a",
+     "sha256": "b04962192b6d8c5152795a2cc3f51d839d98501d178f0fe3fbaaabd9df442ca6",
+     "size": 93336,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "uma-special-week",
+   "name": "特别周",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-special-week_stream_qdq.onnx",
+     "url": "models/uma-special-week/uma-special-week_stream_qdq.onnx",
+     "sha256": "c1827e54e12fd70294bda25f48ae23948de29ff037f0025b7533efbf03dc7b2f",
+     "size": 42799751
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-special-week/male.m4a",
+     "sha256": "2d605f9d8134557a73637f86d50fdb87a77a15e908b90c8a2e7b2d9c0f660b2d",
+     "size": 86558,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-special-week/female.m4a",
+     "sha256": "89a4e05bddc5d1470992e471f75eff869b9c39c3d4cf83797f26289ab7db92c9",
+     "size": 92667,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-mcqueen",
+   "name": "目白麦昆",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-mcqueen_stream_qdq.onnx",
+     "url": "models/uma-mcqueen/uma-mcqueen_stream_qdq.onnx",
+     "sha256": "0f1a7b981eb59c17a1f44b143eb87e34f01e55e4692f409c126728cf79f82ec7",
+     "size": 42799751
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-mcqueen/male.m4a",
+     "sha256": "e37c0ca34baaec88ecb12a0b4ea4c43607ed914585c8745322349d61abe54a72",
+     "size": 88704,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-mcqueen/female.m4a",
+     "sha256": "85c83a620f40830e3e080f1d9f71224849fa6431a8bd74311a9c2da3cbe61f42",
+     "size": 92068,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-rice-shower",
+   "name": "米浴",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-rice-shower_stream_qdq.onnx",
+     "url": "models/uma-rice-shower/uma-rice-shower_stream_qdq.onnx",
+     "sha256": "ed41a4cd2150caf8a3fca3b3f5387f410ce62c93b82c25592d6cb74daa4bb2c8",
+     "size": 42799746
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-rice-shower/male.m4a",
+     "sha256": "f1d288c348aca262c213a3b4dbe7d0ee8249f6cbefe811c09ebe9ca20622bde7",
+     "size": 86675,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-rice-shower/female.m4a",
+     "sha256": "d8d67793886400ef735f4e62a59424a01aa19340c055438189bee63d3c5262b4",
+     "size": 93087,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-oguri",
+   "name": "小栗帽",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-oguri_stream_qdq.onnx",
+     "url": "models/uma-oguri/uma-oguri_stream_qdq.onnx",
+     "sha256": "0cb74bd3bfa2a45c98a46ec6bc3911120519b718aded271985e89d74c25e27b3",
+     "size": 42799747
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-oguri/male.m4a",
+     "sha256": "5c95a28f3a99b7d09f5d11074f5afe94a937baaadde164af0f980e6ad4af4477",
+     "size": 87007,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-oguri/female.m4a",
+     "sha256": "e47e72b2015c922b296ed383dc13d430bc699ecc82317fae73fe1676209482a8",
+     "size": 91949,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-tachyon",
+   "name": "爱丽速子",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-tachyon_stream_qdq.onnx",
+     "url": "models/uma-tachyon/uma-tachyon_stream_qdq.onnx",
+     "sha256": "4b575824db5bb81ff6b44eea86bb43370b7e6ba5102e598b148f87e387d0f034",
+     "size": 42799751
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-tachyon/male.m4a",
+     "sha256": "2ce2b645f9453061560b36f4dbcaad784ff7a8e998e2fab0966639bc9be53fd8",
+     "size": 86215,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-tachyon/female.m4a",
+     "sha256": "0e503f3050e48c9faaa6eb1b579236dd2a660eba06269be28b6fa5fc24005747",
+     "size": 91473,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-manhattan-cafe",
+   "name": "曼城茶座",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-manhattan-cafe_stream_qdq.onnx",
+     "url": "models/uma-manhattan-cafe/uma-manhattan-cafe_stream_qdq.onnx",
+     "sha256": "6c952cb1bc603a8de09bd14e25ad75bf4030ffeed79586265784d172735a2c72",
+     "size": 42799745
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-manhattan-cafe/male.m4a",
+     "sha256": "f9a83b16bffdb0af10f937e3d673a8772448c56e6f847e4f5796ff1b2d73dec2",
+     "size": 85066,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-manhattan-cafe/female.m4a",
+     "sha256": "9663b5333b01d890cf50097674295f29cbfaca55e7fb402b500d2319ba22906f",
+     "size": 90156,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-daiwa-scarlet",
+   "name": "大和赤骥",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-daiwa-scarlet_stream_qdq.onnx",
+     "url": "models/uma-daiwa-scarlet/uma-daiwa-scarlet_stream_qdq.onnx",
+     "sha256": "dda6365eddb453143c12783011e2ffd0c73062f021699494e37ea09c5125ed73",
+     "size": 42799747
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-daiwa-scarlet/male.m4a",
+     "sha256": "c26712968eb10636c1ffcfeb0993cb466b7a7545ecb160ca73bf62186687e197",
+     "size": 88493,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-daiwa-scarlet/female.m4a",
+     "sha256": "4f3e2813a1a9044775a8f5be7ecf3a7652fa267ee4947e5097d8a49866ed9408",
+     "size": 92662,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-vodka",
+   "name": "伏特加",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-vodka_stream_qdq.onnx",
+     "url": "models/uma-vodka/uma-vodka_stream_qdq.onnx",
+     "sha256": "10e29070b61231ee186f68e439c016dab809b98daa726bf25e56d38d763fb62b",
+     "size": 42799752
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-vodka/male.m4a",
+     "sha256": "551e8147295eb45ada889ef5dd3b47322baad6e5dae2bea814ca44f7239b645f",
+     "size": 86096,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-vodka/female.m4a",
+     "sha256": "0ec939c91ea190db2a88d73dc887d215807e002dd2ccbccf6a8c667ade4e8c65",
+     "size": 92451,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-kitasan-black",
+   "name": "北部玄驹",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-kitasan-black_stream_qdq.onnx",
+     "url": "models/uma-kitasan-black/uma-kitasan-black_stream_qdq.onnx",
+     "sha256": "09fa37295dc509f7fbbaf1a259bed24cc4a277edfe71c8e57dac5d5d5ee5f1aa",
+     "size": 42799753
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-kitasan-black/male.m4a",
+     "sha256": "760ce618977bfbcc7c8cca5cf8c8900e7664bfed0e981e1f4a89c0964e55bc42",
+     "size": 89035,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-kitasan-black/female.m4a",
+     "sha256": "74209b6125fe3036f8709911094cf14347ca0166c296e70485e9fa6216ea109a",
+     "size": 91824,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uma-nice-nature",
+   "name": "优秀素质",
+   "author": "TLME（Hugging Face）",
+   "desc": "RVC，BeBox 转成流式 · huggingface.co/TLME/RVC-Umamusume",
+   "license": "MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TLME/RVC-Umamusume",
+   "files": [
+    {
+     "name": "uma-nice-nature_stream_qdq.onnx",
+     "url": "models/uma-nice-nature/uma-nice-nature_stream_qdq.onnx",
+     "sha256": "d0a713db65a1429226a95183e9fea7ffb52d1483d872254745e1c027ba733b5c",
+     "size": 42799749
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uma-nice-nature/male.m4a",
+     "sha256": "7cfc9dc12bd7ff5b52c99f801a065a29ddd7b7af7e7516d6e09a36c5cfaf0a04",
+     "size": 88689,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uma-nice-nature/female.m4a",
+     "sha256": "21c686c5aebeaf6830fde1a31a8a11dcd3c8125777242bd685d34c5bfd03593d",
+     "size": 91827,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
   }
  ],
  "previewSource": {

@@ -1,12 +1,12 @@
 # BeBox 音色 / BeBox voices
 
-公开的 RVC 音色，转成手机上实时变声用的流式文件（ONNX，8 位量化，每个约 38 MB）。`models.json` 是清单，App 里「添加仓库」填它的地址即可：
+公开的 RVC 音色，转成手机上实时变声用的流式文件（ONNX，8 位量化，每个约 37–43 MB）。`models.json` 是清单，App 里「添加仓库」填它的地址即可：
 
 ```
 https://raw.githubusercontent.com/1000xlottey/bebox-voices/main/models.json
 ```
 
-Public RVC voices converted to a streaming file a phone can run (ONNX, 8-bit, about 38 MB each). `models.json` is the list an app reads.
+Public RVC voices converted to a streaming file a phone can run (ONNX, 8-bit, about 37-43 MB each). `models.json` is the list an app reads.
 
 ## 音色、出处和授权 / Voices, where they come from, their terms
 
@@ -24,6 +24,21 @@ Public RVC voices converted to a streaming file a phone can run (ONNX, 8-bit, ab
 | 阿米娅 | `amiya` | [TogetsuDo/amiya-rvc](https://huggingface.co/TogetsuDo/amiya-rvc) | TogetsuDo（Hugging Face） | 其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音） |
 | 东海帝王 | `teio` | [TogetsuDo/teio-rvc](https://huggingface.co/TogetsuDo/teio-rvc) | TogetsuDo（Hugging Face） | 其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音） |
 | 芙莉莲 | `frieren` | [ichayc/RVC_Frieren](https://huggingface.co/ichayc/RVC_Frieren) | ichayc（Hugging Face） | OpenRAIL（作者注明：仅供学习交流，严禁商业用途；声音版权归声优种崎敦美和《葬送的芙莉莲》制作委员会；禁止用于政治、色情或侮辱性内容） |
+| 千早 · 软绵 | `aiso-howatto` | [aa444rt/RVC_V2_models_5_japanese_womens](https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens) | 千早神社（aa444rt 发布在 Hugging Face） | MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666） |
+| 千早 · 帅气 | `aiso-kakkoii` | [aa444rt/RVC_V2_models_5_japanese_womens](https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens) | 千早神社（aa444rt 发布在 Hugging Face） | MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666） |
+| 千早 · 清爽 | `aiso-sarasara` | [aa444rt/RVC_V2_models_5_japanese_womens](https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens) | 千早神社（aa444rt 发布在 Hugging Face） | MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666） |
+| 千早 · 温润 | `aiso-sittori` | [aa444rt/RVC_V2_models_5_japanese_womens](https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens) | 千早神社（aa444rt 发布在 Hugging Face） | MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666） |
+| 千早 · 利落 | `aiso-syakitto` | [aa444rt/RVC_V2_models_5_japanese_womens](https://huggingface.co/aa444rt/RVC_V2_models_5_japanese_womens) | 千早神社（aa444rt 发布在 Hugging Face） | MIT（作者说明：千早神社提供的五个少女声音的变声模型，按 MIT 授权；官方发布页 chihaya369.booth.pm/items/4701666） |
+| 特别周 | `uma-special-week` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 目白麦昆 | `uma-mcqueen` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 米浴 | `uma-rice-shower` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 小栗帽 | `uma-oguri` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 爱丽速子 | `uma-tachyon` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 曼城茶座 | `uma-manhattan-cafe` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 大和赤骥 | `uma-daiwa-scarlet` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 伏特加 | `uma-vodka` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 北部玄驹 | `uma-kitasan-black` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
+| 优秀素质 | `uma-nice-nature` | [TLME/RVC-Umamusume](https://huggingface.co/TLME/RVC-Umamusume) | TLME（Hugging Face） | MIT（合集作者 TLME 标注的授权；角色出自《赛马娘》，非官方的社区训练产物，声音属于原作和声优，合集作者说明没有逐个测试过） |
 
 - 两个共用模型（内容 HuBERT、音高 RMVPE）是 [MicMask 仓库](https://www.modelscope.ai/models/Taocrypt/MicMask) 转换好的文件，原样放在本仓库的发行版 `base-v1` 里（超过 100 MB，进不了仓库本身）。
 - 样例里的两位说话人录音（`previews/source/`）来自 MicMask 仓库，CC0-1.0。
