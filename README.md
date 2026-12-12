@@ -25,6 +25,6 @@ Public RVC voices converted to a streaming file a phone can run (ONNX, 8-bit, ab
 | 东海帝王 | `teio` | [TogetsuDo/teio-rvc](https://huggingface.co/TogetsuDo/teio-rvc) | TogetsuDo（Hugging Face） | 其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音） |
 | 芙莉莲 | `frieren` | [ichayc/RVC_Frieren](https://huggingface.co/ichayc/RVC_Frieren) | ichayc（Hugging Face） | OpenRAIL（作者注明：仅供学习交流，严禁商业用途；声音版权归声优种崎敦美和《葬送的芙莉莲》制作委员会；禁止用于政治、色情或侮辱性内容） |
 
-- 两个共用模型（内容 HuBERT、音高 RMVPE）没有放在这里，清单里写的是它们在 [MicMask 仓库](https://www.modelscope.ai/models/Taocrypt/MicMask) 的地址。
+- 两个共用模型（内容 HuBERT、音高 RMVPE）是 [MicMask 仓库](https://www.modelscope.ai/models/Taocrypt/MicMask) 转换好的文件，原样放在本仓库的发行版 `base-v1` 里（超过 100 MB，进不了仓库本身）。
 - 样例里的两位说话人录音（`previews/source/`）来自 MicMask 仓库，CC0-1.0。
 - 你是某个音色的作者或权利人、希望它下架：请开一个 issue，会删掉。If you are the author or rights holder of a voice and want it removed, open an issue and it will be taken down.

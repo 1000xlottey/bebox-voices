@@ -4,13 +4,13 @@
  "base": [
   {
    "name": "hubert_dyn8.onnx",
-   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/hubert_dyn8.onnx",
+   "url": "https://github.com/1000xlottey/bebox-voices/releases/download/base-v1/hubert_dyn8.onnx",
    "sha256": "a2e68d92b6f172c5bbffcae0c957c21e2edfd638f91bd1833ecdd6c176f65cd0",
    "size": 123262434
   },
   {
    "name": "rmvpe_q8.onnx",
-   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/rmvpe_q8.onnx",
+   "url": "https://github.com/1000xlottey/bebox-voices/releases/download/base-v1/rmvpe_q8.onnx",
    "sha256": "ef3d4ffedb4da891b5535c055211d39918fd45839159191e7588c847bbb84129",
    "size": 98579742
   }
