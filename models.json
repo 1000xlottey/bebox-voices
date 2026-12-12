@@ -1,0 +1,367 @@
+{
+ "version": 1,
+ "name": "BeBox 音色",
+ "base": [
+  {
+   "name": "hubert_dyn8.onnx",
+   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/hubert_dyn8.onnx",
+   "sha256": "a2e68d92b6f172c5bbffcae0c957c21e2edfd638f91bd1833ecdd6c176f65cd0",
+   "size": 123262434
+  },
+  {
+   "name": "rmvpe_q8.onnx",
+   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/rmvpe_q8.onnx",
+   "sha256": "ef3d4ffedb4da891b5535c055211d39918fd45839159191e7588c847bbb84129",
+   "size": 98579742
+  }
+ ],
+ "models": [
+  {
+   "id": "dafeiyu",
+   "name": "大肥鱼",
+   "author": "YukiKaze1337（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/YukiKaze1337/DaFeiYu_rvc_v2_40k",
+   "license": "MIT（作者注明：训练素材是机械合成音，不是真人录音）",
+   "gender": "female",
+   "source": "https://huggingface.co/YukiKaze1337/DaFeiYu_rvc_v2_40k",
+   "files": [
+    {
+     "name": "dafeiyu_stream_qdq.onnx",
+     "url": "models/dafeiyu/dafeiyu_stream_qdq.onnx",
+     "sha256": "d8a8db5f9aed72d74f16ef2704cfedd3789886d0e8a9ec8a8919a85bcc89335c",
+     "size": 37991188
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/dafeiyu/male.m4a",
+     "sha256": "866230e15ff0b62f9d73846a3705a4a3cba8aa0d88540b4381a922b7beb0f6ed",
+     "size": 87763,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/dafeiyu/female.m4a",
+     "sha256": "8160eea51efb7e73fc806f7280cf8c7b21f77e7421662e53f29b7973c6a069a0",
+     "size": 93573,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "maobailing",
+   "name": "猫白灵",
+   "author": "maotianchen（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/maotianchen/maobailing_rvc",
+   "license": "Apache-2.0（作者注明：训练数据全部是语音合成的产物，没有用真人语音）",
+   "gender": "female",
+   "source": "https://huggingface.co/maotianchen/maobailing_rvc",
+   "files": [
+    {
+     "name": "maobailing_stream_qdq.onnx",
+     "url": "models/maobailing/maobailing_stream_qdq.onnx",
+     "sha256": "5ee610fcc15995bf44dc630b3b31b8702e6b231ef6e63c0f550e857a973ebf9c",
+     "size": 37991181
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/maobailing/male.m4a",
+     "sha256": "30b9b2ff2ef72547d2d994cf25a80674478a87cf91ff13cfcf6d7ffc76661f04",
+     "size": 85296,
+     "duration": 10.181,
+     "pitch": 12
+    },
+    "female": {
+     "url": "previews/maobailing/female.m4a",
+     "sha256": "8c7daaac7cceb1467b10e6ab071dff3530b7ca6f89cf16eace9ecada215b48c7",
+     "size": 88988,
+     "duration": 10.866,
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "id": "tomori",
+   "name": "高松灯",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/tomori-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/tomori-rvc",
+   "files": [
+    {
+     "name": "tomori_stream_qdq.onnx",
+     "url": "models/tomori/tomori_stream_qdq.onnx",
+     "sha256": "b59c038322485dea1e11050c773ca5e79d695317eb6cf3e0b90c5017cf9f6e1c",
+     "size": 42799752
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/tomori/male.m4a",
+     "sha256": "2887c49c8d31ba1c3bcd6ea3a9537da7ab93817bc27ecd32567c12df09e61e63",
+     "size": 87346,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/tomori/female.m4a",
+     "sha256": "ff14be520a84768673d97e1d48400c8992a5b34ed3f26203288f914a1d3808d9",
+     "size": 93177,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "anon",
+   "name": "千早爱音",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/anon-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/anon-rvc",
+   "files": [
+    {
+     "name": "anon_stream_qdq.onnx",
+     "url": "models/anon/anon_stream_qdq.onnx",
+     "sha256": "dc50b29576b78e170bdb87f1b3db06bc178a4e9ae16ede78e089a526d78eaa41",
+     "size": 37991173
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/anon/male.m4a",
+     "sha256": "0787e19ec10d6de7d91f186a2c079ead76c95bdaf81a14e890f5be7af00348ab",
+     "size": 87035,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/anon/female.m4a",
+     "sha256": "73cc1eae82ed63e2359f513bddc07d3c0fc60bbd762a5144c2ca4851a3933e06",
+     "size": 92790,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "mutsumi",
+   "name": "若叶睦",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/mutsumi-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/mutsumi-rvc",
+   "files": [
+    {
+     "name": "mutsumi_stream_qdq.onnx",
+     "url": "models/mutsumi/mutsumi_stream_qdq.onnx",
+     "sha256": "071c9e68e21da0cacc68385ea9ac11b3097ccfe50563900d0be009a0987f3814",
+     "size": 37991192
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/mutsumi/male.m4a",
+     "sha256": "ed1650a89297bff8c50a1ef1c3b6e06aa586dd0cd16be99656a3231a4e1172fd",
+     "size": 88106,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/mutsumi/female.m4a",
+     "sha256": "6779317d22608e0a95509e2855154085db7a368ebad9ee60f3419ab3f5972a8c",
+     "size": 93387,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "sakiko",
+   "name": "丰川祥子",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/sakiko-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/sakiko-rvc",
+   "files": [
+    {
+     "name": "sakiko_stream_qdq.onnx",
+     "url": "models/sakiko/sakiko_stream_qdq.onnx",
+     "sha256": "1a7a02c82349bfc606149ca65de15a146f0d6c9e0246697dd2a2f0e65fab625d",
+     "size": 37991193
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/sakiko/male.m4a",
+     "sha256": "b87974bdf39bb2b6eb14e5eb2c280b4e849b2c5167d075db7811b82ddde2aae3",
+     "size": 88577,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/sakiko/female.m4a",
+     "sha256": "967cf8bfe12a2ae6d97175290354d60b15ffd48da57ab3d35b7ee840b0849f16",
+     "size": 92183,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "uika",
+   "name": "三角初华",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/uika-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/uika-rvc",
+   "files": [
+    {
+     "name": "uika_stream_qdq.onnx",
+     "url": "models/uika/uika_stream_qdq.onnx",
+     "sha256": "fa49aa127bc93b0c0fe8f12943e627f096416afdf68b40c34fee5259d76c1862",
+     "size": 37991184
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/uika/male.m4a",
+     "sha256": "533f1a0c24920e548249656c7970715dfc31862715914cd573dbcf363d57fcc1",
+     "size": 86172,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/uika/female.m4a",
+     "sha256": "32df55a59fca87f231e7a467537e6caefe840be2446233f54d6222619cc05976",
+     "size": 92034,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "amiya",
+   "name": "阿米娅",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/amiya-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/amiya-rvc",
+   "files": [
+    {
+     "name": "amiya_stream_qdq.onnx",
+     "url": "models/amiya/amiya_stream_qdq.onnx",
+     "sha256": "21ab0346e76d9666368e81cfe19963e5c379b7e99023283d4e08b24917867461",
+     "size": 37991178
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/amiya/male.m4a",
+     "sha256": "6a21c7a607258dc8f17e3f47e1fd7cdb5a8da44b9bb281f58df4840c435172c4",
+     "size": 88415,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/amiya/female.m4a",
+     "sha256": "32f1da8607f21ae9d264b31c743c186a21166bb6b4efd202b8512c4f8f59ce9f",
+     "size": 92075,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "teio",
+   "name": "东海帝王",
+   "author": "TogetsuDo（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/TogetsuDo/teio-rvc",
+   "license": "其他（作者注明：非官方的社区训练产物，没有得到角色、演出者、作品或相关团体的认可或授权；请合法使用，不要把生成的声音当作官方演出或录音）",
+   "gender": "anime",
+   "source": "https://huggingface.co/TogetsuDo/teio-rvc",
+   "files": [
+    {
+     "name": "teio_stream_qdq.onnx",
+     "url": "models/teio/teio_stream_qdq.onnx",
+     "sha256": "73069fed3bc65150a585b39427cd080b531ccb819e6570c7672f646be658d90a",
+     "size": 37991189
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/teio/male.m4a",
+     "sha256": "a76d8e03a503bec6ba5a8e0a12b5dd78c8ec2a0596ce123521b57f8e043cd4f5",
+     "size": 88716,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/teio/female.m4a",
+     "sha256": "cad83101bb48e8424b579a2813aeead24f8df8267251bc660133b4d4bb83695c",
+     "size": 94178,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  },
+  {
+   "id": "frieren",
+   "name": "芙莉莲",
+   "author": "ichayc（Hugging Face）",
+   "desc": "RVC v2 40k，BeBox 转成流式 · huggingface.co/ichayc/RVC_Frieren",
+   "license": "OpenRAIL（作者注明：仅供学习交流，严禁商业用途；声音版权归声优种崎敦美和《葬送的芙莉莲》制作委员会；禁止用于政治、色情或侮辱性内容）",
+   "gender": "anime",
+   "source": "https://huggingface.co/ichayc/RVC_Frieren",
+   "files": [
+    {
+     "name": "frieren_stream_qdq.onnx",
+     "url": "models/frieren/frieren_stream_qdq.onnx",
+     "sha256": "b58e35cc28de18e83da2a1213a8c037f5258bc986a263ef14b72395f6abe3c9e",
+     "size": 37991190
+    }
+   ],
+   "preview": {
+    "male": {
+     "url": "previews/frieren/male.m4a",
+     "sha256": "3a4454479fdab3d581edae9cb826513e3aa738db7683959b0a33de21e5e65dfa",
+     "size": 86385,
+     "duration": 10.181,
+     "pitch": 14
+    },
+    "female": {
+     "url": "previews/frieren/female.m4a",
+     "sha256": "cda834fa8d74338e54c78f0a19ab89d0f9f7d619ee415e74f6ee1245d725776b",
+     "size": 92421,
+     "duration": 10.866,
+     "pitch": 2
+    }
+   }
+  }
+ ],
+ "previewSource": {
+  "license": "CC0-1.0",
+  "male": {
+   "url": "previews/source/male.m4a",
+   "sha256": "1ef620fb3f06b067b005bfd91304ac2e98b7f54c30d143189f58b99d33f04e27",
+   "size": 86433,
+   "duration": 10.181,
+   "f0_median": 114.2
+  },
+  "female": {
+   "url": "previews/source/female.m4a",
+   "sha256": "15ba4b20024c104586e638262851bde4294ed717039d202271355eeb94e439b0",
+   "size": 92401,
+   "duration": 10.866,
+   "f0_median": 219.7
+  }
+ }
+}
