@@ -49,6 +49,7 @@ Public RVC voices converted to a streaming file a phone can run (ONNX, 8-bit, ab
 | 极乐迪斯科旁白 | `de-narrator` | [Its7up/Disco-Elysium-Narrator-RVC-v2](https://huggingface.co/Its7up/Disco-Elysium-Narrator-RVC-v2) | Its7up（Hugging Face） | 作者没有注明授权（游戏《极乐迪斯科》旁白的声音，非官方） |
 | 要塞中文旁白 | `stronghold-zh` | [Metalhead33/RVC_Stronghold_Chinese_Narrator](https://huggingface.co/Metalhead33/RVC_Stronghold_Chinese_Narrator) | Metalhead33（Hugging Face） | 作者没有注明授权（游戏《要塞》中文旁白的声音，非官方） |
 | 美竹兰 | `bang-ran` | [Wanlau/RVC_BanGDream](https://huggingface.co/Wanlau/RVC_BanGDream) | Wanlau（Hugging Face） | 作者没有注明授权（角色出自《BanG Dream!》，非官方的社区训练产物） |
+| 湊友希那 | `bang-yukina` | [Wanlau/RVC_BanGDream](https://huggingface.co/Wanlau/RVC_BanGDream) | Wanlau（Hugging Face） | 作者没有注明授权（角色出自《BanG Dream!》，非官方的社区训练产物） |
 
 - 两个共用模型（内容 HuBERT、音高 RMVPE）是 [MicMask 仓库](https://www.modelscope.ai/models/Taocrypt/MicMask) 转换好的文件，原样放在本仓库的发行版 `base-v1` 里（超过 100 MB，进不了仓库本身）。
 - 样例里的两位说话人录音（`previews/source/`）来自 MicMask 仓库，CC0-1.0。
